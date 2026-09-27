@@ -32,12 +32,15 @@
 
 ## At the market
 
-Show your order code, check your produce, pay the farmer (cash, bank transfer or mobile wallet). You only pay for what you accept. See the [Returns policy](https://gleangrid.ahmershah.dev/returns) for problems found at home.
+Show your order code and collect. If you paid online at checkout (Easypaisa, JazzCash or card) there is nothing to pay; if you chose cash, check your produce and pay the farmer — you only pay for what you accept. Online payments are refunded automatically if you cancel before the cut-off or the farmer declines. See the [Returns policy](https://gleangrid.ahmershah.dev/returns) for problems found at home.
 
 ## Favourites, alerts and family
 
 - Tap ♥ on any product, stall or market — it flies into the header heart instantly. Tap again to remove it and watch it fly back out.
 - Turn on **restock alerts** on favourites to be told when a sold-out item returns.
+- On any sold-out product, tap **Notify me when it’s back** for a one-time alert when the farmer restocks.
+- Sign in with **Google or Facebook** — you’ll be asked once for your phone and address. Manage connections under *Profile → Connected accounts*.
+- **Basket Buddy** (bottom-right) answers tap-to-ask questions about your own orders, tracking, basket, favourites and payments.
 - **Family sharing** links household accounts so members can see and collect each other's orders.
 
 ## Reviews

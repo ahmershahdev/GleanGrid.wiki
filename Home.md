@@ -28,9 +28,10 @@
 
 ## The idea in one minute
 
-Shoppers rarely know which farmers will be at a market, what they'll bring, or at what price — so they arrive to sold-out stalls. Farmers can't take orders before market day, so they guess how much to pick. GleanGrid puts the week's stock online, lets customers reserve it against real inventory and choose a pickup window, and leaves payment where it has always been: at the stall, farmer to customer.
+Shoppers rarely know which farmers will be at a market, what they'll bring, or at what price — so they arrive to sold-out stalls. Farmers can't take orders before market day, so they guess how much to pick. GleanGrid puts the week's stock online, lets customers reserve it against real inventory and choose a pickup window, and lets them pay online (Easypaisa, JazzCash or card) or at the stall, farmer to customer.
 
-- **No online payment** and **no delivery** — by design (MarketLink SRS §1.5).
+- **Online payments** with Easypaisa, JazzCash or card — or cash at pickup — with automatic refunds. **No delivery**, by design (MarketLink SRS §1.5).
+- **Sign in with Google or Facebook**, price-history charts, a Sindh seasonal calendar, photo reviews, stall badges and back-in-stock alerts.
 - **Three roles:** customer, farmer, administrator — each with its own dashboard.
 - **Eight languages** including right-to-left Urdu and Arabic; light and dark themes.
 - **Built for bursty market mornings:** row-level locks on stock and pickup capacity, idempotent toggles, after-commit notifications.
@@ -41,4 +42,4 @@ Laravel 12 · PHP 8.2+ · Inertia.js 3 · React 19 · Tailwind CSS 4 · Vite 8 �
 
 ## Project background
 
-GleanGrid was built by **Syed Ahmer Shah** (with **Syed Hassan**) for the Aptech TechWiz 7 championship, answering the *MarketLink — eGreen Basket* brief.
+GleanGrid was designed and built solely by **Syed Ahmer Shah** for the Aptech TechWiz 7 championship, answering the *MarketLink — eGreen Basket* brief.

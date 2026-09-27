@@ -3,7 +3,7 @@
 ## Create an account
 
 1. **Join GleanGrid** → choose *Customer* and enter your name, username, e-mail, phone and address (all required by the SRS).
-2. Tick the reCAPTCHA box and submit.
+2. Complete the security check (a Cloudflare Turnstile or reCAPTCHA box — usually a single tick, often automatic) and submit.
 3. Enter the **six-digit code** we e-mail you. You can browse without verifying, but ordering needs a verified address.
 
 ## Find food

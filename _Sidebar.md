@@ -14,6 +14,8 @@
 - [[Order Lifecycle]]
 - [[Database Design]]
 - [[Security Model]]
+- [[Payments]]
+- [[Race Conditions]]
 - [[SEO and Performance]]
 - [[Internationalisation]]
 

@@ -19,6 +19,8 @@
 | Sell on it | [[Farmer Guide]] |
 | Run the platform | [[Admin Guide]] |
 | Know how it's protected | [[Security Model]] |
+| Understand online payments | [[Payments]] |
+| See how it never oversells | [[Race Conditions]] |
 | Put it online | [[Deployment]] |
 | Add a language or fix a translation | [[Internationalisation]] |
 | Understand SEO, speed and accessibility work | [[SEO and Performance]] |
@@ -34,7 +36,8 @@ Shoppers rarely know which farmers will be at a market, what they'll bring, or a
 - **Sign in with Google or Facebook**, price-history charts, a Sindh seasonal calendar, photo reviews, stall badges and back-in-stock alerts.
 - **Three roles:** customer, farmer, administrator — each with its own dashboard.
 - **Eight languages** including right-to-left Urdu and Arabic; light and dark themes.
-- **Built for bursty market mornings:** row-level locks on stock and pickup capacity, idempotent toggles, after-commit notifications.
+- **Built for bursty market mornings:** row-level locks on stock, coupons and pickup capacity, idempotent payments, after-commit notifications — proven with a 50-process stress test.
+- **Layered protection:** signed form tickets, Cloudflare Turnstile / reCAPTCHA v3, CSRF tokens regenerated on every page load, a new CSP nonce on every response, Argon2id, HMAC-verified payment callbacks.
 
 ## Stack
 
@@ -43,3 +46,5 @@ Laravel 12 · PHP 8.2+ · Inertia.js 3 · React 19 · Tailwind CSS 4 · Vite 8 �
 ## Project background
 
 GleanGrid was designed and built solely by **Syed Ahmer Shah** for the Aptech TechWiz 7 championship, answering the *MarketLink — eGreen Basket* brief.
+
+**Read the story:** [the case study](https://ahmershah.dev/blogs/gleangrid-case-study-farmers-market-preorder-platform) (how it was designed and built) · [The Last Mango Problem](https://ahmershah.dev/blogs/the-last-mango-problem-race-conditions-in-a-real-marketplace) (race conditions in the checkout).

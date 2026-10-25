@@ -74,7 +74,7 @@ The sign-in page has one-tap tiles for each. Every `@gleangrid.test` account is 
 
 | Command | What it does |
 |---|---|
-| `php artisan gleangrid:llms` | Regenerates `public/llms.txt` and `llms-full.txt` from live data |
+| `php artisan gleangrid:llms` | Rebuilds the cached `/llms.txt` and `/llms-full.txt` (add `--write` for static copies) |
 | `php artisan gleangrid:export-sql` | Rewrites the SRS deliverable SQL scripts from the current schema and data |
 | `php artisan test` | Runs the feature test suite against `gleangrid_test` |
 | `php artisan optimize` / `optimize:clear` | Cache / clear config, routes and views |

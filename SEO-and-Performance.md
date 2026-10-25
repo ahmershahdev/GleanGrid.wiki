@@ -2,7 +2,7 @@
 
 ## Meta tags
 
-`App\Support\Seo` resolves, per route, a **title (40–60 chars)** and **description (≈150–160 chars)** — hand-written for static pages, composed from whole sentences for markets, stalls and products. They are rendered server-side in `app.blade.php` and swapped client-side by `<Seo />` using matching `head-key`s.
+`App\Support\Seo` resolves, per route, a **title under 60 characters** and a **description under 150** (`Seo::TITLE_MAX` / `DESCRIPTION_MAX`; longer composed text is cut at a word boundary) — hand-written for static pages, composed from whole sentences for markets, stalls and products. With SSR they come from `<Seo />` in the server-rendered head, exactly once; `app.blade.php` prints its own copy only when the SSR renderer is off or down. `tests/Feature/SeoLimitsTest.php` checks every public URL (static pages, every market, stall and product, the 404 page) for the limits, the full Open Graph / Twitter set, a canonical and valid JSON-LD.
 
 Every page carries: `description`, `robots` (`noindex, nofollow` on private areas), canonical URL, Open Graph (`type`, `site_name`, `locale`, `title`, `description`, `url`, `image`, `image:secure_url`, `image:type`, `image:width/height` **1200×1200 (1:1)**, `image:alt`) and Twitter card tags.
 
@@ -16,8 +16,8 @@ Every page carries: `description`, `robots` (`noindex, nofollow` on private area
 ## Crawling
 
 - `/sitemap.xml` — live, cached for an hour, with image entries for products and stalls.
-- `/robots.txt` — public pages open; account areas, JSON endpoints and faceted duplicates closed; explicit rules for AI crawlers.
-- `/llms.txt` and `/llms-full.txt` — AI-readable summaries generated from live data (`php artisan gleangrid:llms`).
+- `/robots.txt` — a route (`TextController`) built from `APP_URL`, so the `Sitemap:` line always matches the deployment; public pages open; account areas, JSON endpoints and faceted duplicates closed; explicit rules for AI crawlers.
+- `/llms.txt` and `/llms-full.txt` — AI-readable summaries built from live data on request and cached for an hour (`php artisan gleangrid:llms` rebuilds; `--write` also saves static copies to `public/`).
 - Mixed-case URLs and common aliases 301 to the canonical path.
 
 ## Performance

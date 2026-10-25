@@ -2,6 +2,7 @@
 
 **Get going**
 - [[Getting Started]]
+- [[Docker]]
 - [[Troubleshooting]]
 
 **Guides**
@@ -11,6 +12,7 @@
 
 **Under the hood**
 - [[Architecture]]
+- [[URL Map]]
 - [[Order Lifecycle]]
 - [[Database Design]]
 - [[Security Model]]

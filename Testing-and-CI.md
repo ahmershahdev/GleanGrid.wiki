@@ -28,7 +28,7 @@ Tests use a real MySQL/MariaDB database called `gleangrid_test` (see `phpunit.xm
 | `StructuredDataTest` | the site-search URL resolves; the founder is the ahmershah.dev Person; Product ↔ LocalBusiness ↔ Place linked by `@id` |
 | `Unit/OrderStateMachineTest` | the only order transitions the server accepts |
 
-**133 tests, 779 assertions.**
+**138 tests, 2,500+ assertions.**
 
 ## Continuous integration
 

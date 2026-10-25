@@ -4,7 +4,7 @@
 
 **Farm fresh, just a click away.** GleanGrid is an open-source pre-order marketplace for the farmers markets of Hyderabad, Sindh. Farmers publish their weekly stock, prices and pickup windows; customers reserve produce online and collect it at the stall, paying the farmer in person.
 
-> **Complete and archived.** GleanGrid is a finished portfolio project and is not hosted; the repository is read-only. Final version: [v1.0.0](https://github.com/ahmershahdev/GleanGrid/releases/tag/v1.0.0). Code: [ahmershahdev/GleanGrid](https://github.com/ahmershahdev/GleanGrid). Run it locally: [[Getting Started]].
+> **Maintained.** Latest release: [v1.1.0](https://github.com/ahmershahdev/GleanGrid/releases/latest). Quickest start: [[Docker]].
 
 ---
 
